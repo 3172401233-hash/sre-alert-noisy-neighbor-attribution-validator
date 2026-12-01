@@ -1,0 +1,17 @@
+{
+  "name": "sre-alert-noisy-neighbor-attribution-validator",
+  "version": "1.0.0",
+  "description": "共享节点告警归因器：区分自身资源耗尽、邻居噪声与上游传播（仅离线指标分析）",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
